@@ -1,0 +1,28 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Hello DashboardController!{% endblock %}
+
+{% block body %}
+
+<div class="example-wrapper">
+
+
+
+    {% if is_granted('ROLE_ADMIN') %}
+        <p>You are logged in as <strong>Admin</strong>. You have full access.</p>
+    {% elseif is_granted('ROLE_USER') %}
+        <p>You are logged in as <strong>Regular User</strong>. Limited access granted.</p>
+    {% endif %}
+
+
+
+    {# <h1>Hello {{ controller_name }}! ✅</h1>
+
+    This friendly message is coming from:
+    <ul>
+        <li>Your controller at <code>C:/lee/JuvJuvSecu/src/Controller/DashboardController.php</code></li>
+        <li>Your template at <code>C:/lee/JuvJuvSecu/templates/dashboard/index.html.twig</code></li>
+    </ul> #}
+</div>
+{% endblock %}
+
